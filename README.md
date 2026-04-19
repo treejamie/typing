@@ -1,21 +1,5 @@
 # Typing
 
-**TODO: Add description**
+My typing isn't as accurate or as fast as I would like it to be.
 
-## Installation
-
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `typing` to your list of dependencies in `mix.exs`:
-
-```elixir
-def deps do
-  [
-    {:typing, "~> 0.1.0"}
-  ]
-end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/typing>.
-
+This basic application takes keybr.com datafiles and displays them using a very basic http server.
